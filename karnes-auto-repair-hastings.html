@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Karnes Auto Repair | Honest Auto Repair in Hastings, Nebraska</title>
+<meta name="description" content="Karnes Auto Repair at 623 E 2nd St in Hastings, Nebraska. Honest repairs, fair prices and a call before any extra work. Open Monday to Friday. Call (402) 463 6731.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Yellowtail&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --white:#F7F5F0;--ink:#141414;--red:#C81E28;--yellow:#FFD60A;--sky:#1E6DC0;--asphalt:#1C1D1F;--concrete:#D9D5CB;--glass:#15202B;
+  --gut:clamp(18px,4vw,64px);
+  --ease:cubic-bezier(.2,.75,.2,1);
+  --script:'Yellowtail','Brush Script MT',cursive;
+}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{font:500 clamp(17px,1.02rem + .2vw,20px)/1.5 'Archivo',system-ui,-apple-system,'Segoe UI',sans-serif;color:var(--ink);background:var(--white);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer;border:0;background:none}
+:focus-visible{outline:3px solid var(--sky);outline-offset:3px}
+.dark :focus-visible,.redfield :focus-visible{outline-color:var(--yellow)}
+::selection{background:var(--yellow);color:var(--ink)}
+.d{font-weight:900;font-stretch:125%;letter-spacing:-.025em;line-height:.95;text-wrap:balance}
+.script{font-family:var(--script);font-weight:400;letter-spacing:0;line-height:1}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+.ribbon{background:var(--ink);color:#E4E1DA;font-size:14px;line-height:1.35;padding:10px var(--gut);display:flex;justify-content:space-between;gap:16px}
+.ribbon a{color:#fff}
+
+.btn{display:inline-flex;align-items:center;gap:.6em;font-weight:800;text-decoration:none;padding:1.05em 1.5em;background:var(--red);color:#fff;transition:transform .25s var(--ease),background .25s}
+.btn svg{width:1.1em;height:1.1em;flex:none;transition:transform .25s var(--ease)}
+.btn:hover{transform:translateY(-3px)}
+.btn:hover svg{transform:rotate(-12deg) scale(1.1)}
+.btn:active{transform:translateY(0) scale(.97)}
+.btn.ink{background:var(--ink)}
+.link{font-weight:800;text-underline-offset:.25em;text-decoration-thickness:2px}
+.link:hover{text-decoration-thickness:4px}
+
+/* hero: the white wall, the red stripe, the sign by the road */
+.hero{position:relative;background:var(--white);overflow:hidden}
+.stripe{height:14px;background:var(--red);transform-origin:0 50%;animation:paint 1s var(--ease) both}
+@keyframes paint{from{transform:scaleX(0)}}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:18px var(--gut)}
+.mark{text-decoration:none;display:flex;align-items:baseline;gap:10px}
+.mark .script{font-size:38px;color:var(--red)}
+.mark b{font-weight:900;font-stretch:125%;font-size:15px;letter-spacing:.01em}
+.nav ul{display:flex;gap:clamp(16px,2.4vw,36px);list-style:none;align-items:center}
+.nav ul a{text-decoration:none;font-weight:700}
+.nav ul a:not(.btn):hover{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:.3em}
+.nav .btn{padding:.7em 1.15em}
+.hero-in{position:relative;z-index:2;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:var(--gut);padding:clamp(8px,2vw,28px) var(--gut) 0}
+h1{display:flex;flex-direction:column}
+h1 .script{font-size:clamp(120px,21.5vw,360px);color:var(--red);line-height:.82;margin-left:-.03em;padding:.08em .12em .1em 0;clip-path:inset(0 100% 0 0);animation:write 1.5s cubic-bezier(.6,.1,.3,1) .35s forwards}
+@keyframes write{to{clip-path:inset(0 -10% 0 0)}}
+h1 .blk{font-weight:900;font-stretch:125%;font-size:clamp(34px,6.4vw,106px);letter-spacing:-.01em;line-height:.9;margin-top:-.06em;opacity:0;transform:translateY(24px);animation:up .8s var(--ease) 1.2s forwards}
+@keyframes up{to{opacity:1;transform:none}}
+.hero-copy{max-width:31em;margin-top:clamp(22px,2.6vw,38px);opacity:0;transform:translateY(24px);animation:up .8s var(--ease) 1.4s forwards}
+.hero-copy p{font-size:clamp(19px,1.1rem + .6vw,26px);line-height:1.35}
+.status{display:inline-flex;align-items:center;gap:.6em;font-weight:800;margin-top:18px}
+.status i{width:.7em;height:.7em;border-radius:50%;background:#1D9A4B;flex:none}
+.status.shut i{background:var(--red)}
+.status.open i{animation:blink 1.8s ease-in-out infinite}
+@keyframes blink{50%{opacity:.25}}
+.cta{display:flex;flex-wrap:wrap;gap:18px 28px;align-items:center;margin-top:26px}
+
+/* the roadside sign */
+.sign{position:relative;width:clamp(250px,25vw,350px);align-self:start;display:flex;flex-direction:column;align-items:center;padding-bottom:0;opacity:0;transform:translateY(40px);animation:up 1s var(--ease) .9s forwards}
+.sign-top{width:86%;background:#fff;padding:14px 10px 12px;text-align:center;outline:6px solid var(--ink);outline-offset:-6px}
+.sign-top .script{display:block;font-size:clamp(50px,5.4vw,74px);color:var(--red)}
+.sign-top b{display:block;font-weight:900;font-stretch:125%;font-size:clamp(13px,1.35vw,18px);margin-top:2px}
+.board{width:100%;background:var(--yellow);margin-top:10px;padding:16px 12px 14px;display:grid;gap:8px;outline:6px solid var(--ink);outline-offset:-6px;perspective:600px}
+.row{display:grid;grid-template-columns:repeat(10,1fr);gap:2px}
+.cell{display:block;text-align:center;font-weight:900;font-stretch:75%;font-size:clamp(24px,2.5vw,34px);line-height:1.12;color:var(--ink);backface-visibility:hidden}
+.cell.flip{animation:flip .42s ease-in-out}
+@keyframes flip{0%{transform:rotateX(0)}50%{transform:rotateX(90deg)}100%{transform:rotateX(0)}}
+.pole{position:absolute;left:50%;top:100%;margin-left:-9px;width:18px;height:1800px;background:var(--ink)}
+.namer{width:100%;margin-top:10px;display:grid;gap:6px}
+.namer label{font-weight:800;font-size:16px}
+.namer input{width:100%;border:3px solid var(--ink);background:#fff;padding:.6em .7em;font-weight:700;border-radius:0}
+
+/* the station */
+.lot{position:relative;z-index:1;background:var(--sky);margin-top:clamp(28px,4vw,64px);padding-top:clamp(40px,5vw,80px)}
+.lot .station{display:block;width:min(70%,1120px);margin-left:var(--gut);height:auto;overflow:visible}
+.lot::after{content:"";display:block;height:clamp(26px,3.6vw,54px);background:var(--concrete)}
+.cloud{position:absolute;top:18%;left:0;width:22vw;max-width:300px;height:auto;opacity:.92;animation:drift 70s linear infinite}
+.cloud.b{top:34%;width:14vw;animation-duration:95s;animation-delay:-40s}
+@keyframes drift{from{transform:translateX(-30vw)}to{transform:translateX(110vw)}}
+.lot.in .door{animation:rollup 1.7s cubic-bezier(.5,0,.2,1) .5s forwards}
+@keyframes rollup{to{transform:translateY(-112px)}}
+.js .lamp{opacity:0}
+.lot.in .lamp{animation:lampon .5s ease 2.2s forwards}
+@keyframes lampon{to{opacity:1}}
+.hero-sign-wrap{display:flex}
+
+/* promise */
+.promise{background:var(--asphalt);color:#fff;padding:clamp(88px,12vw,190px) var(--gut);display:grid;grid-template-columns:7fr 5fr;gap:clamp(40px,6vw,110px);align-items:start}
+.promise h2{font-size:clamp(36px,6vw,100px)}
+.vows{list-style:none;display:grid;gap:clamp(36px,4.6vw,66px);margin-top:clamp(40px,6vw,90px)}
+.vows h3{font-size:clamp(26px,3vw,46px);color:var(--yellow)}
+.vows blockquote{font-size:clamp(18px,1rem + .45vw,23px);line-height:1.45;margin-top:12px;max-width:30em}
+.vows cite{display:block;font-style:normal;font-weight:800;margin-top:8px}
+.pump{position:sticky;top:28px;background:var(--white);color:var(--ink);padding:0 0 26px;justify-self:end;width:min(100%,430px)}
+.pump-cap{background:var(--red);color:#fff;padding:14px 22px;display:flex;align-items:baseline;justify-content:space-between}
+.pump-cap .script{font-size:40px}
+.pump-cap b{font-weight:900;font-stretch:125%;font-size:14px}
+.pump dl{background:var(--ink);color:#fff;margin:22px 22px 0;padding:8px 22px}
+.pump dl div{padding:18px 0}
+.pump dl div+div{box-shadow:0 -4px 0 #2c2c2c}
+.pump dt{font-size:16px;font-weight:600;color:#D8D5CE}
+.pump dd{font-weight:900;font-stretch:112%;font-size:clamp(64px,7vw,104px);line-height:1;font-variant-numeric:tabular-nums;display:flex;align-items:flex-start;letter-spacing:-.02em}
+.digit{display:inline-block;height:1em;overflow:hidden}
+.digit>span{display:block;transition:transform 1.9s cubic-bezier(.15,.8,.2,1)}
+.digit>span>i{display:block;height:1em;font-style:normal}
+.pump p{margin:20px 22px 0;font-size:16px}
+
+/* full bleed photo */
+.band{position:relative;height:clamp(300px,52vw,720px);overflow:hidden;background:#111}
+.band img{width:100%;height:120%;object-fit:cover;will-change:transform}
+
+/* jobs */
+.jobs{padding:clamp(88px,12vw,190px) var(--gut)}
+.jobs h2{font-size:clamp(36px,6vw,100px);max-width:13em}
+.jobs-grid{display:grid;grid-template-columns:6fr 6fr;gap:var(--gut);margin-top:clamp(40px,6vw,90px);align-items:start}
+.joblist{list-style:none}
+.joblist button{display:block;width:100%;text-align:left;font-weight:900;font-stretch:125%;letter-spacing:-.025em;line-height:1;font-size:clamp(30px,4.4vw,72px);padding:.2em 0;color:#B9B4A8;transition:color .3s,transform .4s var(--ease)}
+.joblist button:hover,.joblist button[aria-pressed=true]{color:var(--ink)}
+.joblist button[aria-pressed=true]{transform:translateX(.35em)}
+.joblist li{position:relative}
+.joblist li::before{content:"";position:absolute;left:0;top:50%;width:.9em;height:.9em;margin-top:-.45em;background:var(--red);font-size:clamp(14px,1.4vw,22px);transform:scale(0);transition:transform .4s var(--ease)}
+.joblist li:has(button[aria-pressed=true])::before{transform:scale(1)}
+.pane{position:sticky;top:28px}
+.pane figure{display:grid;gap:16px}
+.pane .shot{aspect-ratio:4/3;overflow:hidden;background:#111}
+.pane img{width:100%;height:100%;object-fit:cover}
+.pane figcaption{font-size:clamp(18px,1rem + .45vw,23px);line-height:1.4}
+.pane figcaption b{display:block;margin-top:6px;font-weight:800}
+.js .pane{display:grid}
+.js .pane figure{grid-area:1/1;opacity:0;visibility:hidden;transition:opacity .5s,visibility 0s .5s}
+.js .pane figure.on{opacity:1;visibility:visible;transition:opacity .5s}
+.js .pane figure img{transform:scale(1.1);transition:transform 1.4s var(--ease)}
+.js .pane figure.on img{transform:scale(1)}
+
+/* reviews */
+.redfield{background:var(--red);color:#fff;padding:clamp(88px,12vw,190px) var(--gut)}
+.redfield h2{font-size:clamp(36px,6vw,100px)}
+.shout{font-family:var(--script);color:var(--yellow);font-size:clamp(58px,11vw,190px);line-height:.92;margin-top:clamp(36px,5vw,70px);padding:.06em .1em .12em 0}
+.shout+cite{display:block;font-style:normal;font-weight:800;margin-top:6px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:clamp(40px,6vw,110px);margin-top:clamp(48px,7vw,110px);align-items:start}
+.two h3{font-size:clamp(24px,2.6vw,40px);margin-bottom:clamp(20px,2.6vw,36px)}
+.two ul{list-style:none;display:grid;gap:clamp(26px,3vw,42px)}
+.two blockquote{font-size:clamp(18px,1rem + .5vw,24px);line-height:1.42}
+.two cite{display:block;font-style:normal;font-weight:800;margin-top:8px}
+
+/* visit */
+.visit{background:var(--yellow);padding:clamp(88px,12vw,180px) var(--gut);display:grid;grid-template-columns:6fr 6fr;gap:clamp(40px,6vw,110px);align-items:start}
+.visit h2{font-size:clamp(34px,4.7vw,80px)}
+.visit p{font-size:clamp(19px,1rem + .6vw,25px);max-width:22em;margin-top:22px}
+.notes{list-style:none;margin-top:26px;display:grid;gap:8px;font-weight:700}
+.hours{width:100%;border-collapse:collapse;font-size:clamp(19px,1rem + .7vw,28px);font-weight:700}
+.hours caption{text-align:left;font-weight:900;font-stretch:125%;font-size:clamp(24px,2.6vw,40px);letter-spacing:-.02em;padding-bottom:16px}
+.hours th,.hours td{text-align:left;padding:.5em .6em;border-bottom:3px solid var(--ink)}
+.hours td{text-align:right;font-variant-numeric:tabular-nums}
+.hours tr.today th,.hours tr.today td{background:var(--ink);color:var(--yellow)}
+.hours tr.off{color:#5c5200}
+.visit .shot{aspect-ratio:16/8;overflow:hidden;margin-top:clamp(28px,4vw,48px);background:#111}
+.visit .shot img{width:100%;height:100%;object-fit:cover}
+
+/* close */
+.close{background:var(--ink);color:#fff;padding:clamp(70px,9vw,140px) var(--gut) 0;overflow:hidden;text-align:center}
+.close .script{display:block;font-size:clamp(130px,33vw,560px);color:var(--red);line-height:.8;padding:.1em .1em .16em;white-space:nowrap}
+.js .close .script{clip-path:inset(0 100% 0 0)}
+.js .close.in .script{clip-path:inset(0 -10% 0 0);transition:clip-path 1.8s cubic-bezier(.6,.1,.3,1)}
+.close p{font-weight:900;font-stretch:125%;font-size:clamp(20px,3.3vw,54px);letter-spacing:-.02em;margin-top:-.2em;padding-bottom:clamp(40px,6vw,90px)}
+.foot{background:var(--ink);color:#CFCBC2;font-size:16px;padding:26px var(--gut);display:flex;flex-wrap:wrap;gap:10px 32px;justify-content:space-between;box-shadow:0 -4px 0 #2a2a2a inset}
+.foot a{color:#fff}
+
+.js .rise{opacity:0;transform:translateY(28px)}
+.js .rise.in,.js .in>.rise,.js .in .rise{opacity:1;transform:none;transition:opacity .7s var(--ease),transform .9s var(--ease);transition-delay:calc(var(--d,0)*80ms)}
+.dock{display:none}
+
+@media (max-width:900px){
+  .nav ul li:not(.keep){display:none}
+  .hero-in{grid-template-columns:1fr}
+  h1 .script{font-size:33vw}
+  h1 .blk{font-size:10vw}
+  .sign{width:min(100%,330px);justify-self:center;margin-top:8px}
+  .cell{font-size:28px}
+  .sign-top .script{font-size:64px}
+  .sign-top b{font-size:16px}
+  .pole{position:static;margin:0;height:80px}
+  .lot{margin-top:-40px;padding-top:70px}
+  .lot .station{width:150%;margin-left:-6%}
+  .d{font-stretch:108%}
+  h1 .blk{white-space:nowrap}
+  .promise,.jobs-grid,.two,.visit{grid-template-columns:1fr}
+  .pump{position:static;justify-self:stretch;width:100%}
+  .pane{top:0;z-index:3;background:var(--white);padding:12px 0 6px;order:-1}
+  .pane .shot{aspect-ratio:16/9}
+  .pane figcaption{min-height:5.6em;font-size:17px}
+  .joblist button[aria-pressed=true]{transform:translateX(.5em)}
+  .dock{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:50}
+  .dock .btn{width:100%;justify-content:center;padding:1em}
+  .foot{padding-bottom:96px}
+  .ribbon{font-size:13px}
+  .ribbon .r2{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  h1 .script,.js .close .script{clip-path:none}
+  h1 .blk,.hero-copy,.sign,.js .lamp{opacity:1;transform:none}
+  .door{transform:translateY(-112px)}
+  .js .rise{opacity:1!important;transform:none!important}
+  .cloud{transform:translateX(30vw)}
+  html{scroll-behavior:auto}
+}
+</style>
+</head>
+<body>
+<div class="ribbon"><span>Sample website by Onyx Rise Media</span><span class="r2">Made for Karnes Auto Repair, Hastings, Nebraska</span></div>
+
+<header class="hero">
+  <div class="stripe" aria-hidden="true"></div>
+  <nav class="nav" aria-label="Main">
+    <a class="mark" href="#top" aria-label="Karnes Auto Repair home"><span class="script">Karnes</span><b>AUTO REPAIR</b></a>
+    <ul>
+      <li><a href="#promise">How we work</a></li>
+      <li><a href="#jobs">What we fix</a></li>
+      <li><a href="#reviews">Reviews</a></li>
+      <li><a href="#visit">Hours</a></li>
+      <li class="keep"><a class="btn" href="tel:+14024636731">Call</a></li>
+    </ul>
+  </nav>
+  <div class="hero-in" id="top">
+    <div>
+      <h1><span class="script">Karnes</span><span class="blk">AUTO REPAIR</span></h1>
+      <div class="hero-copy">
+        <p>The honest garage on East 2nd Street in Hastings. Todd and the crew fix it right, explain it plainly and call you before any extra work.</p>
+        <p class="status" id="status" hidden><i aria-hidden="true"></i><span></span></p>
+        <div class="cta">
+          <a class="btn" href="tel:+14024636731"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.600 10.800a15.100 15.100 0 0 0 6.600 6.600l2.200-2.200a1 1 0 0 1 1-.250 11.400 11.400 0 0 0 3.600.600 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.500a1 1 0 0 1 1 1c0 1.250.200 2.450.600 3.600a1 1 0 0 1-.250 1z"/></svg>Call (402) 463 6731</a>
+          <a class="link" href="https://www.google.com/maps/dir/?api=1&destination=Karnes+Auto+Repair+623+E+2nd+St+Hastings+NE+68901" rel="noopener">Get directions</a>
+        </div>
+      </div>
+    </div>
+    <div class="sign">
+      <div class="sign-top"><span class="script">Karnes</span><b>AUTO REPAIR</b></div>
+      <div class="board" id="board" role="img" aria-label="Roadside sign reading: We appreciate your business">
+        <div class="row"></div><div class="row"></div><div class="row"></div><div class="row"></div>
+      </div>
+      <form class="namer" id="namer" autocomplete="off">
+        <label for="nm">Put your name on our sign</label>
+        <input id="nm" name="nm" type="text" maxlength="10" placeholder="Your first name" autocapitalize="characters">
+      </form>
+      <div class="pole" aria-hidden="true"></div>
+    </div>
+  </div>
+  <div class="lot" aria-hidden="true">
+    <svg class="cloud" viewBox="0 0 300 90"><path d="M40 80a30 30 0 0 1 8-59 44 44 0 0 1 84-8 36 36 0 0 1 62 14 28 28 0 0 1 66 22 22 22 0 0 1-4 31z" fill="#fff"/></svg>
+    <svg class="cloud b" viewBox="0 0 300 90"><path d="M40 80a30 30 0 0 1 8-59 44 44 0 0 1 84-8 36 36 0 0 1 62 14 28 28 0 0 1 66 22 22 22 0 0 1-4 31z" fill="#fff"/></svg>
+    <svg class="station" viewBox="0 0 1180 330">
+      <defs>
+        <clipPath id="bay1"><rect x="50" y="198" width="222" height="132"/></clipPath>
+        <clipPath id="bay2"><rect x="296" y="198" width="222" height="132"/></clipPath>
+      </defs>
+      <!-- canopy -->
+      <rect x="470" y="62" width="660" height="34" fill="#F7F5F0"/>
+      <rect x="470" y="62" width="660" height="9" fill="#C81E28"/>
+      <rect x="470" y="96" width="660" height="8" fill="#0d3f73" opacity=".35"/>
+      <rect x="716" y="96" width="13" height="234" fill="#141414"/>
+      <rect x="1068" y="96" width="13" height="234" fill="#141414"/>
+      <!-- building -->
+      <rect x="20" y="118" width="560" height="212" fill="#F7F5F0"/>
+      <rect x="20" y="118" width="560" height="11" fill="#C81E28"/>
+      <text x="48" y="182" font-family="Yellowtail,cursive" font-size="58" fill="#C81E28">Karnes</text>
+      <text x="204" y="178" font-family="Archivo,sans-serif" font-weight="900" font-size="29" fill="#141414" style="font-stretch:125%">AUTO REPAIR</text>
+      <!-- bay 1 with a car inside -->
+      <rect x="50" y="198" width="222" height="132" fill="#15202B"/>
+      <g clip-path="url(#bay1)">
+        <path d="M96 330v-34l14-34h102l14 34v34z" fill="#C81E28"/>
+        <path d="M118 266h86l9 26h-104z" fill="#9ec7ee"/>
+        <rect x="92" y="306" width="138" height="10" fill="#e9e6df"/>
+        <circle class="lamp" cx="112" cy="302" r="9" fill="#FFE98A"/><circle class="lamp" cx="210" cy="302" r="9" fill="#FFE98A"/>
+        <rect x="100" y="320" width="22" height="12" fill="#0b0b0b"/><rect x="200" y="320" width="22" height="12" fill="#0b0b0b"/>
+        <g class="door">
+          <rect x="50" y="198" width="222" height="132" fill="#DDE5EA"/>
+          <g fill="#2a3b4a"><rect x="58" y="206" width="46" height="34"/><rect x="110" y="206" width="46" height="34"/><rect x="162" y="206" width="46" height="34"/><rect x="214" y="206" width="50" height="34"/><rect x="58" y="246" width="46" height="34"/><rect x="110" y="246" width="46" height="34"/><rect x="162" y="246" width="46" height="34"/><rect x="214" y="246" width="50" height="34"/><rect x="58" y="286" width="46" height="36"/><rect x="110" y="286" width="46" height="36"/><rect x="162" y="286" width="46" height="36"/><rect x="214" y="286" width="50" height="36"/></g>
+        </g>
+      </g>
+      <!-- bay 2 closed -->
+      <g clip-path="url(#bay2)">
+        <rect x="296" y="198" width="222" height="132" fill="#DDE5EA"/>
+        <g fill="#2a3b4a"><rect x="304" y="206" width="46" height="34"/><rect x="356" y="206" width="46" height="34"/><rect x="408" y="206" width="46" height="34"/><rect x="460" y="206" width="50" height="34"/><rect x="304" y="246" width="46" height="34"/><rect x="356" y="246" width="46" height="34"/><rect x="408" y="246" width="46" height="34"/><rect x="460" y="246" width="50" height="34"/><rect x="304" y="286" width="46" height="36"/><rect x="356" y="286" width="46" height="36"/><rect x="408" y="286" width="46" height="36"/><rect x="460" y="286" width="50" height="36"/></g>
+      </g>
+      <!-- office door -->
+      <rect x="534" y="226" width="34" height="104" fill="#15202B"/>
+      <!-- pump island -->
+      <rect x="770" y="318" width="270" height="12" fill="#BDB8AC"/>
+      <g>
+        <rect x="800" y="234" width="46" height="84" fill="#F7F5F0"/><rect x="800" y="234" width="46" height="15" fill="#C81E28"/><rect x="807" y="256" width="32" height="20" fill="#15202B"/><path d="M846 262q20 6 16 44" fill="none" stroke="#141414" stroke-width="5" stroke-linecap="round"/>
+        <rect x="882" y="234" width="46" height="84" fill="#F7F5F0"/><rect x="882" y="234" width="46" height="15" fill="#C81E28"/><rect x="889" y="256" width="32" height="20" fill="#15202B"/><path d="M928 262q20 6 16 44" fill="none" stroke="#141414" stroke-width="5" stroke-linecap="round"/>
+        <rect x="964" y="234" width="46" height="84" fill="#F7F5F0"/><rect x="964" y="234" width="46" height="15" fill="#C81E28"/><rect x="971" y="256" width="32" height="20" fill="#15202B"/><path d="M1010 262q20 6 16 44" fill="none" stroke="#141414" stroke-width="5" stroke-linecap="round"/>
+      </g>
+    </svg>
+  </div>
+</header>
+
+<main>
+<section class="promise dark" id="promise" aria-labelledby="promise-h">
+  <div>
+    <h2 class="d rise" id="promise-h">No surprises on the bill.</h2>
+    <ul class="vows">
+      <li class="rise"><h3 class="d">They call first.</h3><blockquote>&ldquo;They do not price gouge and always call and get express authorization before doing additional repairs. They don&rsquo;t have hidden costs or fees.&rdquo;<cite>Adam P., Google review</cite></blockquote></li>
+      <li class="rise"><h3 class="d">They explain it.</h3><blockquote>&ldquo;They are honest with prices and parts. They also take the time to help you understand the issue. Reasonably priced.&rdquo;<cite>Tealtra Q., Google review</cite></blockquote></li>
+      <li class="rise"><h3 class="d">They fit you in.</h3><blockquote>&ldquo;They are always able to fit me in right away and get any issues taken care of as soon as possible. They are very reasonably priced as well.&rdquo;<cite>Maddie K., Google review</cite></blockquote></li>
+    </ul>
+  </div>
+  <aside class="pump rise" aria-label="Karnes Auto Repair by the numbers">
+    <div class="pump-cap"><span class="script">Karnes</span><b>BY THE NUMBERS</b></div>
+    <dl>
+      <div><dt>Stars on Google</dt><dd data-roll="4.7">4.7</dd></div>
+      <div><dt>Google reviews</dt><dd data-roll="86">86</dd></div>
+      <div><dt>Years customers say they have come back</dt><dd data-roll="20+">20+</dd></div>
+    </dl>
+    <p>Numbers from the Karnes Auto Repair Google listing and its reviews.</p>
+  </aside>
+</section>
+
+<div class="band"><img loading="lazy" src="https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?w=2000&q=74&auto=format&fit=crop" alt="A mechanic's hands working a wrench deep in an engine bay" data-par></div>
+
+<section class="jobs" id="jobs" aria-labelledby="jobs-h">
+  <h2 class="d rise" id="jobs-h">From oil changes to engines.</h2>
+  <div class="jobs-grid">
+    <ul class="joblist" id="joblist">
+      <li><button type="button" data-k="0" aria-pressed="true">Oil changes</button></li>
+      <li><button type="button" data-k="1" aria-pressed="false">Starters</button></li>
+      <li><button type="button" data-k="2" aria-pressed="false">Transmissions</button></li>
+      <li><button type="button" data-k="3" aria-pressed="false">Engines</button></li>
+      <li><button type="button" data-k="4" aria-pressed="false">Actuators</button></li>
+      <li><button type="button" data-k="5" aria-pressed="false">That weird noise</button></li>
+    </ul>
+    <div class="pane" id="pane" aria-live="polite">
+      <figure class="on"><div class="shot"><img loading="lazy" src="https://images.unsplash.com/photo-1768689033119-c3ac1e437d20?w=1300&h=975&q=76&auto=format&fit=crop" alt="Fresh golden motor oil being poured"></div><figcaption>&ldquo;Price is always on point and they can usually get your vehicle in the shop within 24hrs.&rdquo;<b>Jon R., Google review</b></figcaption></figure>
+      <figure><div class="shot"><img loading="lazy" src="https://images.unsplash.com/photo-1517524206127-48bbd363f3d7?w=1300&h=975&q=76&auto=format&fit=crop" alt="A mechanic working on an engine in a shop"></div><figcaption>&ldquo;Family was in town for a funeral and our starter went out! They towed our van from our hotel and replaced the starter and had us on our way all within 3 hours!!&rdquo;<b>CourtneyRae J., Google review</b></figcaption></figure>
+      <figure><div class="shot"><img loading="lazy" src="https://images.unsplash.com/photo-1702146713858-8e7d1cc29fe8?w=1300&h=975&q=76&auto=format&fit=crop" alt="A mechanic working underneath a raised car"></div><figcaption>&ldquo;We were traveling through, when we lost our transmission. This team was so helpful, did everything they could to get us back on the road.&rdquo;<b>Taylor M., Google review</b></figcaption></figure>
+      <figure><div class="shot"><img loading="lazy" src="https://images.unsplash.com/photo-1527383418406-f85a3b146499?w=1300&h=975&q=76&auto=format&fit=crop" alt="A clean classic V8 engine under the hood"></div><figcaption>&ldquo;Had an engine go out and Todd fixed me up with a low mileage replacement engine for a price that couldn&rsquo;t be matched!&rdquo;<b>Chris N., Google review</b></figcaption></figure>
+      <figure><div class="shot"><img loading="lazy" src="https://images.unsplash.com/photo-1625047509248-ec889cbff17f?w=1300&h=975&q=76&auto=format&fit=crop" alt="A mechanic leaning into an open engine bay"></div><figcaption>&ldquo;Was very reasonable priced for my actuator getting replaced and was very professional over the phone and when I picked my car up.&rdquo;<b>Hailey G., Google review</b></figcaption></figure>
+      <figure><div class="shot"><img loading="lazy" src="https://images.unsplash.com/photo-1631972241361-330c704b90f1?w=1300&h=975&q=76&auto=format&fit=crop" alt="A well used repair garage with tools along the walls"></div><figcaption>&ldquo;It seems like they always have time and they explain stuff to me which I seriously appreciate.&rdquo;<b>Bobbi S., Google review</b></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="redfield" id="reviews" aria-labelledby="reviews-h">
+  <h2 class="d rise" id="reviews-h">Locals and travelers agree.</h2>
+  <p class="shout rise">Love the 50s feel to it.</p><cite class="rise">Jesse S., Google review</cite>
+  <div class="two">
+    <div>
+      <h3 class="d rise">From Hastings</h3>
+      <ul>
+        <li class="rise"><blockquote>&ldquo;Karnes is my go to place for all my auto needs, for all my vehicles, for over 20 years! You cannot beat their service and integrity.&rdquo;<cite>Deborah M.</cite></blockquote></li>
+        <li class="rise"><blockquote>&ldquo;This is my number one go to. The staff and owner are down to earth good guys and they are honest and reliable.&rdquo;<cite>Marlie</cite></blockquote></li>
+        <li class="rise"><blockquote>&ldquo;One of the best auto mechanics in Hastings. They are honest, skilled and knowledgeable. I don&rsquo;t take my vehicles anywhere else.&rdquo;<cite>Adam P.</cite></blockquote></li>
+        <li class="rise"><blockquote>&ldquo;Have known Todd for 20 yrs. And trust him and his crew for honest repairs.&rdquo;<cite>Brian R.</cite></blockquote></li>
+      </ul>
+    </div>
+    <div>
+      <h3 class="d rise">Passing through</h3>
+      <ul>
+        <li class="rise"><blockquote>&ldquo;They went above and beyond to get us all fixed up as quickly as they could, and gave us a perfect estimation of when the work would be complete.&rdquo;<cite>Taylor M.</cite></blockquote></li>
+        <li class="rise"><blockquote>&ldquo;Fair and reasonable pricing and exceptional service!! Thank you!!!&rdquo;<cite>CourtneyRae J.</cite></blockquote></li>
+        <li class="rise"><blockquote>&ldquo;Used Karnes before we moved to Kansas and was able to call him up and ask about something we were having fixed where we live now. He explained everything to me in a way that I was able to understand and retain.&rdquo;<cite>Emily B.</cite></blockquote></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="visit" id="visit" aria-labelledby="visit-h">
+  <div>
+    <h2 class="d rise" id="visit-h">Come see us on East 2nd.</h2>
+    <p class="rise" style="--d:1">623 E 2nd St, Hastings, NE 68901. Look for the red Karnes sign and the canopy out front.</p>
+    <div class="cta rise" style="--d:2">
+      <a class="btn ink" href="tel:+14024636731">Call (402) 463 6731</a>
+      <a class="link" href="https://www.google.com/maps/dir/?api=1&destination=Karnes+Auto+Repair+623+E+2nd+St+Hastings+NE+68901" rel="noopener">Get directions</a>
+    </div>
+    <ul class="notes rise" style="--d:3">
+      <li>Appointments recommended.</li>
+      <li>Credit and debit cards accepted.</li>
+      <li>Wheelchair accessible entrance and parking.</li>
+    </ul>
+  </div>
+  <div>
+  <table class="hours rise" id="hours">
+    <caption>Shop hours</caption>
+    <tbody>
+      <tr data-d="1"><th scope="row">Monday</th><td>7:30 AM to 5:30 PM</td></tr>
+      <tr data-d="2"><th scope="row">Tuesday</th><td>7:30 AM to 5:30 PM</td></tr>
+      <tr data-d="3"><th scope="row">Wednesday</th><td>7:30 AM to 5:30 PM</td></tr>
+      <tr data-d="4"><th scope="row">Thursday</th><td>7:30 AM to 5:30 PM</td></tr>
+      <tr data-d="5"><th scope="row">Friday</th><td>7:30 AM to 5:30 PM</td></tr>
+      <tr data-d="6" class="off"><th scope="row">Saturday</th><td>Closed</td></tr>
+      <tr data-d="0" class="off"><th scope="row">Sunday</th><td>Closed</td></tr>
+    </tbody>
+  </table>
+    <div class="shot"><img loading="lazy" src="https://images.unsplash.com/photo-1637640125496-31852f042a60?w=1300&h=732&q=76&auto=format&fit=crop" alt="A drawer of well used wrenches and sockets"></div>
+  </div>
+</section>
+
+<section class="close" aria-label="Thank you">
+  <span class="script" aria-hidden="true">Karnes</span>
+  <p>We appreciate your business.</p>
+</section>
+</main>
+
+<footer class="foot">
+  <span>Karnes Auto Repair, 623 E 2nd St, Hastings, NE 68901</span>
+  <span><a href="tel:+14024636731">(402) 463 6731</a></span>
+  <span>Sample website by <a href="https://onyxriseagency.com" rel="noopener">Onyx Rise Media</a>. Photos are placeholders until we use yours.</span>
+</footer>
+<div class="dock"><a class="btn" href="tel:+14024636731">Call (402) 463 6731</a></div>
+
+<script>
+(function(){
+  var d=document, root=d.documentElement; root.classList.add('js');
+  var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // shop clock: Hastings is on Central time
+  function ct(){
+    try{
+      var p=new Intl.DateTimeFormat('en-US',{timeZone:'America/Chicago',weekday:'short',hour:'numeric',minute:'numeric',hour12:false}).formatToParts(new Date()), o={};
+      p.forEach(function(x){o[x.type]=x.value;});
+      return {d:['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(o.weekday), m:(+o.hour%24)*60+(+o.minute)};
+    }catch(e){var n=new Date();return {d:n.getDay(),m:n.getHours()*60+n.getMinutes()};}
+  }
+  var t=ct(), wk=t.d>=1&&t.d<=5, open=wk&&t.m>=450&&t.m<1050, when;
+  if(!open){when=(wk&&t.m<450)?'today':((t.d>=1&&t.d<=4)?'tomorrow':'Monday');}
+  var st=d.getElementById('status');
+  st.hidden=false; st.classList.add(open?'open':'shut');
+  st.querySelector('span').textContent=open?'Open now until 5:30 PM':'Closed now. Opens '+when+' at 7:30 AM';
+  var row=d.querySelector('#hours tr[data-d="'+t.d+'"]'); if(row)row.classList.add('today');
+
+  // the letter board
+  var board=d.getElementById('board'), rows=[].slice.call(board.querySelectorAll('.row')), cells=[];
+  rows.forEach(function(r){var a=[];for(var i=0;i<10;i++){var c=d.createElement('span');c.className='cell';c.textContent=' ';c.innerHTML='&nbsp;';r.appendChild(c);a.push(c);}cells.push(a);});
+  function put(lines,label){
+    lines.forEach(function(s,r){
+      s=(s||'').slice(0,10); var pad=Math.floor((10-s.length)/2), txt=(new Array(pad+1).join(' ')+s+'          ').slice(0,10);
+      cells[r].forEach(function(c,i){
+        var ch=txt.charAt(i), cur=c.dataset.c||' ';
+        if(ch===cur)return; c.dataset.c=ch;
+        if(reduce){c.textContent=ch===' '?' ':ch;return;}
+        setTimeout(function(){c.classList.remove('flip');void c.offsetWidth;c.classList.add('flip');setTimeout(function(){c.textContent=ch===' '?' ':ch;},210);},(r*10+i)*22);
+      });
+    });
+    board.setAttribute('aria-label','Roadside sign reading: '+label);
+  }
+  var msgs=[
+    [['WE','APPRECIATE','YOUR','BUSINESS'],'We appreciate your business'],
+    open?[['OPEN NOW','TILL 5:30','COME ON','IN'],'Open now till 5:30, come on in']:[['CLOSED NOW','OPEN AGAIN',when.toUpperCase(),'7:30 AM'],'Closed now, open again '+when+' at 7:30 AM'],
+    [['4.7 STARS','FROM 86','GOOGLE','REVIEWS'],'4.7 stars from 86 Google reviews'],
+    [['HONEST','REPAIRS','FAIR','PRICES'],'Honest repairs, fair prices']
+  ], mi=0, named=false, timer;
+  put(msgs[0][0],msgs[0][1]);
+  function cycle(){if(named)return;mi=(mi+1)%msgs.length;put(msgs[mi][0],msgs[mi][1]);}
+  if(!reduce)timer=setInterval(cycle,4200);
+  var nm=d.getElementById('nm');
+  d.getElementById('namer').addEventListener('submit',function(e){e.preventDefault();nm.blur();});
+  nm.addEventListener('input',function(){
+    var v=nm.value.toUpperCase().replace(/[^A-Z ]/g,'').trim().slice(0,10);
+    if(v){named=true;put(['WE','APPRECIATE','YOU',v],'We appreciate you, '+v);}
+    else{named=false;put(msgs[0][0],msgs[0][1]);mi=0;}
+  });
+
+  // entrances
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.16,rootMargin:'0px 0px -6% 0px'});
+  d.querySelectorAll('.rise,.close').forEach(function(el){io.observe(el);});
+  new IntersectionObserver(function(es,ob){if(es[0].isIntersecting){es[0].target.classList.add('in');ob.disconnect();}},{threshold:.45}).observe(d.querySelector('.lot'));
+
+  // pump numbers roll like the old dials
+  d.querySelectorAll('[data-roll]').forEach(function(dd){
+    var v=dd.dataset.roll; dd.setAttribute('aria-label',v); dd.textContent='';
+    v.split('').forEach(function(ch,i){
+      if(/\d/.test(ch)){var w=d.createElement('span');w.className='digit';w.setAttribute('aria-hidden','true');var s=d.createElement('span');for(var n=0;n<=9;n++){var k=d.createElement('i');k.textContent=n;s.appendChild(k);}s.dataset.n=ch;s.style.transitionDelay=(i*140)+'ms';w.appendChild(s);dd.appendChild(w);}
+      else{var x=d.createElement('span');x.setAttribute('aria-hidden','true');x.textContent=ch;dd.appendChild(x);}
+    });
+    if(reduce){dd.querySelectorAll('.digit>span').forEach(function(s){s.style.transform='translateY(-'+s.dataset.n+'em)';});return;}
+    new IntersectionObserver(function(es,ob){es.forEach(function(e){if(!e.isIntersecting)return;ob.disconnect();dd.querySelectorAll('.digit>span').forEach(function(s){s.style.transform='translateY(-'+s.dataset.n+'em)';});});},{threshold:.6}).observe(dd);
+  });
+
+  // jobs
+  var btns=[].slice.call(d.querySelectorAll('#joblist button')), figs=[].slice.call(d.querySelectorAll('#pane figure')), cur=0, touched=false, seen=false;
+  function show(k){cur=k;btns.forEach(function(b,i){b.setAttribute('aria-pressed',i===k?'true':'false');});figs.forEach(function(f,i){f.classList.toggle('on',i===k);});}
+  btns.forEach(function(b,i){
+    b.addEventListener('click',function(){touched=true;show(i);});
+    b.addEventListener('mouseenter',function(){touched=true;show(i);});
+    b.addEventListener('focus',function(){touched=true;show(i);});
+  });
+  new IntersectionObserver(function(es){seen=es[0].isIntersecting;},{threshold:.3}).observe(d.getElementById('pane'));
+  if(!reduce)setInterval(function(){if(seen&&!touched)show((cur+1)%figs.length);},3400);
+
+  // slow move on the wide photo
+  var par=d.querySelector('[data-par]'), tick=false;
+  function onScroll(){tick=false;if(!par||reduce)return;var r=par.parentNode.getBoundingClientRect();if(r.bottom<0||r.top>innerHeight)return;var p=(innerHeight-r.top)/(innerHeight+r.height);par.style.transform='translateY('+(-16*p)+'%)';}
+  addEventListener('scroll',function(){if(!tick){tick=true;requestAnimationFrame(onScroll);}},{passive:true});
+  onScroll();
+})();
+</script>
+</body>
+</html>
