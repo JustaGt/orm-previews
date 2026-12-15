@@ -77,6 +77,7 @@ section{padding:clamp(56px,8vw,112px) 0}
 .ticket li{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:8px 0;font-weight:500;animation:pop .25s ease}
 .ticket li button{border:0;background:#fff;width:36px;height:36px;border-radius:50%;font:600 20px/1 Barlow,sans-serif;cursor:pointer;color:var(--ink)}
 .ticket li button:hover{background:var(--ink);color:#fff}
+.ticket li button::before{content:"";display:block;width:12px;height:2px;background:currentColor;margin:0 auto}
 .ticket .say{margin-top:16px;font-size:16px;color:#2D2A25;background:#fff;border-radius:4px;padding:12px 14px}
 .ticket .acts{display:flex;flex-direction:column;gap:10px;margin-top:18px}
 .ticket .btn{justify-content:center}
@@ -349,7 +350,7 @@ document.documentElement.classList.add('js');
     order.forEach(function(o,i){
       var li=document.createElement('li'),s=document.createElement('span'),b=document.createElement('button');
       s.textContent=o.n+' x '+o.name;
-      b.type='button';b.textContent='−';b.setAttribute('aria-label','Remove one '+o.name);
+      b.type='button';b.setAttribute('aria-label','Remove one '+o.name);
       b.onclick=function(){o.n--;if(o.n<1)order.splice(i,1);draw()};
       li.appendChild(s);li.appendChild(b);list.appendChild(li);
     });
