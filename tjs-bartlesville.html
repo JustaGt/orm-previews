@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TJ's Bartlesville | Old fashioned hamburger joint</title>
+<meta name="description" content="TJ's in Bartlesville, Oklahoma. Old fashioned hamburgers made with fresh Oklahoma beef, never frozen. Dine in, drive thru or call it in at (918) 214 8227.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#F7F5F0;--card:#FFFFFF;--ink:#1C1A17;--soft:#5A554D;--line:#E4E0D7;--must:#EDAE00;--must2:#D99C00;--green:#2B7A4B;--red:#B3261E;--gut:clamp(18px,4vw,56px);--max:1180px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 18px/1.55 Barlow,system-ui,sans-serif}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3{font-family:"Barlow Condensed",Barlow,sans-serif;font-weight:700;line-height:1.02;margin:0;letter-spacing:.005em}
+h1{font-size:clamp(44px,5.4vw,74px)}
+h2{font-size:clamp(34px,4vw,52px)}
+h3{font-size:26px;font-weight:600}
+p{margin:0}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 var(--gut)}
+.btn{display:inline-flex;align-items:center;gap:.5em;background:var(--must);color:var(--ink);font-weight:600;font-size:18px;text-decoration:none;padding:.78em 1.25em;border-radius:3px;border:0;cursor:pointer;font-family:inherit;transition:background .15s,transform .15s}
+.btn:hover{background:var(--must2)}
+.btn:active{transform:translateY(1px)}
+.btn.ghost{background:transparent;box-shadow:inset 0 0 0 2px var(--ink)}
+.btn.ghost:hover{background:var(--ink);color:#fff}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.ribbon{background:var(--ink);color:#E2DFD8;font-size:14px;line-height:1.35;padding:9px var(--gut);display:flex;justify-content:space-between;gap:16px}
+.ribbon a{color:#fff}
+
+header.top{background:var(--paper);position:sticky;top:0;z-index:40}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;padding-top:14px;padding-bottom:14px}
+.mark{display:flex;align-items:baseline;gap:10px;text-decoration:none}
+.mark b{font:700 38px/1 "Barlow Condensed",sans-serif;background:var(--must);padding:2px 10px 4px;border-radius:3px}
+.mark span{font-weight:500;font-size:17px;color:var(--soft)}
+nav.links{display:flex;gap:26px;font-weight:500}
+nav.links a{text-decoration:none}
+nav.links a:hover{text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:2px}
+header.top .btn{padding:.6em 1em;font-size:17px}
+
+.hero{padding:clamp(22px,4vw,54px) 0 clamp(46px,6vw,86px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,60px);align-items:center}
+.hero p.lead{font-size:clamp(19px,1.7vw,23px);max-width:30em;margin-top:22px;color:#2D2A25}
+.hero .acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.status{display:inline-flex;align-items:center;gap:9px;font-weight:600;font-size:17px;margin-bottom:20px}
+.status i{width:11px;height:11px;border-radius:50%;background:var(--soft);flex:none}
+.status.open i{background:var(--green)}
+.status.shut i{background:var(--red)}
+.hero figure{margin:0}
+.hero figure img{width:100%;aspect-ratio:5/4;object-fit:cover;border-radius:4px}
+
+section{padding:clamp(56px,8vw,112px) 0}
+.sec-head{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(20px,4vw,60px);align-items:end;margin-bottom:clamp(28px,4vw,48px)}
+.sec-head p{color:#2D2A25;max-width:34em}
+
+#menu{background:var(--card)}
+.menu-grid{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:clamp(24px,4vw,60px);align-items:start}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,3vw,44px)}
+.group h3{margin-bottom:10px}
+.group ul{list-style:none;margin:0;padding:0}
+.group li{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:11px 0;background:linear-gradient(var(--line),var(--line)) bottom/100% 1px no-repeat}
+.group li span{font-weight:500}
+.group li small{display:block;font-size:15px;color:var(--soft);font-weight:400}
+.add{display:none;flex:none;width:44px;height:44px;border-radius:50%;border:0;background:var(--paper);font:600 24px/1 Barlow,sans-serif;color:var(--ink);cursor:pointer;transition:background .15s,transform .15s}
+.js .add{display:inline-block}
+.add:hover{background:var(--must)}
+.add:active{transform:scale(.92)}
+.side-photos{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:28px}
+.side-photos img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:4px}
+.ticket{display:none;position:sticky;top:96px;background:var(--paper);border-radius:4px;padding:24px 24px 26px}
+.js .ticket{display:block}
+.ticket h3{margin-bottom:6px}
+.ticket p.hint{color:var(--soft);font-size:16px}
+.ticket ol{list-style:none;margin:16px 0 0;padding:0}
+.ticket li{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:8px 0;font-weight:500;animation:pop .25s ease}
+.ticket li button{border:0;background:#fff;width:36px;height:36px;border-radius:50%;font:600 20px/1 Barlow,sans-serif;cursor:pointer;color:var(--ink)}
+.ticket li button:hover{background:var(--ink);color:#fff}
+.ticket .say{margin-top:16px;font-size:16px;color:#2D2A25;background:#fff;border-radius:4px;padding:12px 14px}
+.ticket .acts{display:flex;flex-direction:column;gap:10px;margin-top:18px}
+.ticket .btn{justify-content:center}
+.ticket .clear{background:none;border:0;font:500 16px Barlow,sans-serif;color:var(--soft);text-decoration:underline;cursor:pointer;padding:6px}
+@keyframes pop{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.sample-note{margin-top:26px;font-size:15px;color:var(--soft);max-width:44em}
+
+.band img{width:100%;height:clamp(260px,42vw,560px);object-fit:cover}
+#ways{padding-top:clamp(40px,6vw,80px)}
+.ways{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(18px,3vw,40px)}
+.ways h3{margin-bottom:8px}
+.ways p{color:#2D2A25;font-size:17px}
+.ways a{font-weight:600}
+
+#reviews{background:var(--ink);color:#F3F0EA}
+#reviews .sec-head p{color:#D9D4CA}
+.scores{display:flex;flex-wrap:wrap;gap:14px 44px;margin-bottom:clamp(28px,4vw,46px)}
+.scores div b{font:700 clamp(46px,5vw,68px)/1 "Barlow Condensed",sans-serif;color:var(--must);display:block}
+.scores div span{font-size:16px;color:#D9D4CA}
+.quotes{columns:2;column-gap:clamp(24px,4vw,60px)}
+.quotes blockquote{margin:0 0 26px;break-inside:avoid}
+.quotes blockquote p{font-size:22px;line-height:1.35;font-weight:500}
+.quotes cite{display:block;font-style:normal;font-size:15px;color:#BDB7AB;margin-top:6px}
+
+.find{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(24px,4vw,60px);align-items:start}
+.find address{font-style:normal;font-size:21px;line-height:1.45;margin:18px 0 6px}
+.find .tel{font:700 clamp(40px,4.6vw,60px)/1.05 "Barlow Condensed",sans-serif;text-decoration:none;display:inline-block;margin:14px 0 22px}
+.find .tel:hover{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:6px}
+.find .acts{display:flex;flex-wrap:wrap;gap:12px}
+table.hours{width:100%;border-collapse:collapse;font-size:18px;background:var(--card);border-radius:4px;overflow:hidden}
+table.hours caption{text-align:left;font:600 26px/1.1 "Barlow Condensed",sans-serif;padding:0 0 12px}
+table.hours td{padding:12px 18px}
+table.hours tr:nth-child(odd) td{background:#FBFAF7}
+table.hours td:last-child{text-align:right;font-weight:500}
+table.hours tr.today td{background:var(--must);font-weight:600}
+.find figure{margin:18px 0 0}
+.find figure img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:4px}
+
+footer{background:var(--ink);color:#D9D4CA;padding:40px 0 110px;font-size:16px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px 40px}
+footer b{color:#fff;font:700 30px/1 "Barlow Condensed",sans-serif;display:block;margin-bottom:6px}
+footer a{color:#fff}
+.dock{display:none}
+
+.js .rise{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.js .rise.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.js .rise{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}.ticket li{animation:none}}
+
+@media (max-width:960px){
+  nav.links{display:none}
+  .hero .wrap,.sec-head,.menu-grid,.find{grid-template-columns:1fr}
+  .hero figure{order:-1}
+  .hero figure img{aspect-ratio:16/10}
+  .ticket{position:static}
+  .ways{grid-template-columns:1fr 1fr}
+}
+@media (max-width:640px){
+  body{font-size:17px}
+  .cols{grid-template-columns:1fr}
+  .quotes{columns:1}
+  .quotes blockquote p{font-size:20px}
+  .mark b{font-size:32px}
+  .mark span{font-size:15px}
+  header.top .btn{display:none}
+  .dock{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:50}
+  .dock .btn{width:100%;justify-content:center;padding:1em;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+  .ribbon{font-size:13px}.ribbon .r2{display:none}
+  .ways{grid-template-columns:1fr}
+  footer{padding-bottom:120px}
+}
+</style>
+</head>
+<body>
+<div class="ribbon"><span>Sample website by Onyx Rise Media</span><span class="r2">Made for TJ's, Bartlesville, Oklahoma</span></div>
+
+<header class="top">
+  <div class="wrap">
+    <a class="mark" href="#top" aria-label="TJ's Bartlesville, back to top"><b>TJ's</b><span>Bartlesville, Oklahoma</span></a>
+    <nav class="links" aria-label="Main">
+      <a href="#menu">Menu</a>
+      <a href="#ways">How to order</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#find">Hours and location</a>
+    </nav>
+    <a class="btn" href="tel:+19182148227">Call (918) 214 8227</a>
+  </div>
+</header>
+
+<main id="top">
+<div class="hero">
+  <div class="wrap">
+    <div>
+      <p class="status" id="status" aria-live="polite"><i></i><span>Open Monday to Saturday, 11 AM to 8 PM</span></p>
+      <h1>Old fashioned hamburger joint.</h1>
+      <p class="lead">Fresh Oklahoma homegrown beef, never frozen. Come in and sit down, pull through the drive thru, or call your order in.</p>
+      <div class="acts">
+        <a class="btn" href="tel:+19182148227">Call (918) 214 8227</a>
+        <a class="btn ghost" href="#menu">See the menu</a>
+      </div>
+    </div>
+    <figure><img src="https://images.unsplash.com/photo-1607013251379-e6eecfffe234?w=1500&h=1200&q=78&auto=format&fit=crop" width="1500" height="1200" alt="Double cheeseburger with pickles on a toasted bun"></figure>
+  </div>
+</div>
+
+<section id="menu">
+  <div class="wrap">
+    <div class="sec-head rise">
+      <h2>What's on the grill</h2>
+      <p>Tap the plus next to what you want and we'll put your order together. Then call it in and read it off.</p>
+    </div>
+    <div class="menu-grid">
+      <div class="rise">
+        <div class="cols">
+          <div class="group">
+            <h3>Burgers</h3>
+            <ul>
+              <li><span>Cheeseburger</span><button class="add" type="button" data-item="Cheeseburger" aria-label="Add Cheeseburger">+</button></li>
+              <li><span>Double Cheeseburger<small>A popular pick on Google</small></span><button class="add" type="button" data-item="Double Cheeseburger" aria-label="Add Double Cheeseburger">+</button></li>
+              <li><span>Triple Cheeseburger</span><button class="add" type="button" data-item="Triple Cheeseburger" aria-label="Add Triple Cheeseburger">+</button></li>
+              <li><span>Spicy Double Cheeseburger</span><button class="add" type="button" data-item="Spicy Double Cheeseburger" aria-label="Add Spicy Double Cheeseburger">+</button></li>
+              <li><span>Bacon Cheeseburger</span><button class="add" type="button" data-item="Bacon Cheeseburger" aria-label="Add Bacon Cheeseburger">+</button></li>
+              <li><span>Bacon Double Cheeseburger</span><button class="add" type="button" data-item="Bacon Double Cheeseburger" aria-label="Add Bacon Double Cheeseburger">+</button></li>
+            </ul>
+          </div>
+          <div>
+            <div class="group">
+              <h3>Special burgers</h3>
+              <ul>
+                <li><span>Georgia Peach Burger<small>With grilled peach</small></span><button class="add" type="button" data-item="Georgia Peach Burger" aria-label="Add Georgia Peach Burger">+</button></li>
+                <li><span>Santa Fe Burger</span><button class="add" type="button" data-item="Santa Fe Burger" aria-label="Add Santa Fe Burger">+</button></li>
+                <li><span>TJ's Beach Burger</span><button class="add" type="button" data-item="TJ's Beach Burger" aria-label="Add TJ's Beach Burger">+</button></li>
+              </ul>
+            </div>
+            <div class="group" style="margin-top:28px">
+              <h3>Sides</h3>
+              <ul>
+                <li><span>Fries</span><button class="add" type="button" data-item="Fries" aria-label="Add Fries">+</button></li>
+                <li><span>Tater tots</span><button class="add" type="button" data-item="Tater tots" aria-label="Add Tater tots">+</button></li>
+                <li><span>Onion rings</span><button class="add" type="button" data-item="Onion rings" aria-label="Add Onion rings">+</button></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="side-photos">
+          <img loading="lazy" src="https://images.unsplash.com/photo-1639024471283-03518883512d?w=900&h=675&q=76&auto=format&fit=crop" width="900" height="675" alt="Basket of onion rings">
+          <img loading="lazy" src="https://images.unsplash.com/photo-1576107232684-1279f390859f?w=900&h=675&q=76&auto=format&fit=crop" width="900" height="675" alt="Tray of fries">
+        </div>
+        <p class="sample-note">Sample note for TJ's: this list comes from your Google and DoorDash listings and from what customers named in reviews. Your full menu and prices go here.</p>
+      </div>
+
+      <aside class="ticket rise" aria-label="Your call in order">
+        <h3>Your call in order</h3>
+        <p class="hint" id="hint">Nothing here yet. Tap a plus on the menu.</p>
+        <ol id="list"></ol>
+        <p class="say" id="say" hidden></p>
+        <div class="acts">
+          <a class="btn" href="tel:+19182148227">Call it in: (918) 214 8227</a>
+          <button class="clear" id="clear" type="button" hidden>Start over</button>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<div class="band"><img loading="lazy" src="https://images.unsplash.com/photo-1561758033-d89a9ad46330?w=2000&h=900&q=76&auto=format&fit=crop" width="2000" height="900" alt="Cheeseburger with a pile of fries on a wooden board"></div>
+
+<section id="ways">
+  <div class="wrap">
+    <div class="sec-head rise">
+      <h2>Four ways to get your burger</h2>
+      <p>We're in the Eastland Shopping Center on Frank Phillips Blvd, on the east side of Bartlesville.</p>
+    </div>
+    <div class="ways rise">
+      <div><h3>Dine in</h3><p>Grab a table. One family on Facebook says their kids love the video game up front.</p></div>
+      <div><h3>Drive thru</h3><p>Stay in the car and pull up to the window.</p></div>
+      <div><h3>Call it in</h3><p>Call <a href="tel:+19182148227">(918) 214 8227</a> and place your order ahead.</p></div>
+      <div><h3>Delivery</h3><p>Order through <a href="https://www.doordash.com/store/40501673" rel="noopener">DoorDash</a> and stay home.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="reviews">
+  <div class="wrap">
+    <div class="sec-head rise">
+      <h2>What Bartlesville says</h2>
+      <p>Straight from Google and Facebook, in their words.</p>
+    </div>
+    <div class="scores rise">
+      <div><b>4.6 out of 5</b><span>from 268 reviews on Google</span></div>
+      <div><b>100%</b><span>recommend us on Facebook (7 reviews)</span></div>
+    </div>
+    <div class="quotes rise">
+      <blockquote><p>"Friendly service. Great burgers. Best tater tots in town!"</p><cite>Carrie Newsome, Facebook</cite></blockquote>
+      <blockquote><p>"The best burgers in Bartlesville."</p><cite>Nic D, Google</cite></blockquote>
+      <blockquote><p>"best old fashioned burgers in town!!!"</p><cite>Anita Hazlewood, Facebook</cite></blockquote>
+      <blockquote><p>"Best burgers and fries/tots in town!"</p><cite>Johnny Hailey, Google</cite></blockquote>
+      <blockquote><p>"They fry in beef tallow and use premium ingredients."</p><cite>Jared Hendren, Facebook</cite></blockquote>
+      <blockquote><p>"The food was fresh and delicious."</p><cite>Mz Dee, Google</cite></blockquote>
+      <blockquote><p>"FRIENDLY STAFF! Great Food!!"</p><cite>Fairah Lea Faith, Facebook</cite></blockquote>
+      <blockquote><p>"God bless this business!"</p><cite>Stephen Fleming, Facebook</cite></blockquote>
+    </div>
+  </div>
+</section>
+
+<section id="find">
+  <div class="wrap find">
+    <div class="rise">
+      <h2>Come see us</h2>
+      <address>3925 SE Frank Phillips Blvd, Suite A<br>Eastland Shopping Center<br>Bartlesville, OK 74006</address>
+      <a class="tel" href="tel:+19182148227">(918) 214 8227</a>
+      <div class="acts">
+        <a class="btn" href="https://www.google.com/maps/dir/?api=1&destination=TJ%27s+Eastside+3925+SE+Frank+Phillips+Blvd+Bartlesville+OK+74006" rel="noopener">Get directions</a>
+        <a class="btn ghost" href="https://www.facebook.com/profile.php?id=61554501626063" rel="noopener">Find us on Facebook</a>
+      </div>
+      <figure><img loading="lazy" src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=1200&h=675&q=76&auto=format&fit=crop" width="1200" height="675" alt="Double cheeseburger with lettuce, tomato and pickles"></figure>
+    </div>
+    <div class="rise">
+      <table class="hours" id="hours">
+        <caption>Hours</caption>
+        <tr data-d="1"><td>Monday</td><td>11 AM to 8 PM</td></tr>
+        <tr data-d="2"><td>Tuesday</td><td>11 AM to 8 PM</td></tr>
+        <tr data-d="3"><td>Wednesday</td><td>11 AM to 8 PM</td></tr>
+        <tr data-d="4"><td>Thursday</td><td>11 AM to 8 PM</td></tr>
+        <tr data-d="5"><td>Friday</td><td>11 AM to 8 PM</td></tr>
+        <tr data-d="6"><td>Saturday</td><td>11 AM to 8 PM</td></tr>
+        <tr data-d="0"><td>Sunday</td><td>Closed</td></tr>
+      </table>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><b>TJ's Bartlesville</b>Old fashioned hamburger joint. Fresh Oklahoma homegrown beef never frozen.</div>
+    <div>3925 SE Frank Phillips Blvd, Suite A, Bartlesville, OK 74006<br><a href="tel:+19182148227">(918) 214 8227</a></div>
+    <div>Sample website by <a href="https://onyxriseagency.com" rel="noopener">Onyx Rise Media</a>.<br>Photos are placeholders until we use yours.</div>
+  </div>
+</footer>
+<div class="dock"><a class="btn" href="tel:+19182148227">Call (918) 214 8227</a></div>
+
+<script>
+document.documentElement.classList.add('js');
+(function(){
+  // open or closed, Bartlesville time
+  var parts={};
+  try{
+    new Intl.DateTimeFormat('en-US',{timeZone:'America/Chicago',weekday:'short',hour:'numeric',minute:'numeric',hour12:false}).formatToParts(new Date()).forEach(function(p){parts[p.type]=p.value});
+  }catch(e){return}
+  var d=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(parts.weekday);
+  var m=(parseInt(parts.hour,10)%24)*60+parseInt(parts.minute,10);
+  var el=document.getElementById('status'),t=el.querySelector('span');
+  var open=d!==0&&m>=660&&m<1200;
+  if(open){el.classList.add('open');t.textContent='Open now until 8 PM'}
+  else{
+    el.classList.add('shut');
+    if(d===0)t.textContent='Closed Sundays. Back Monday at 11 AM';
+    else if(m<660)t.textContent='Closed right now. Opens at 11 AM today';
+    else if(d===6)t.textContent='Closed for the night. Back Monday at 11 AM';
+    else t.textContent='Closed for the night. Opens at 11 AM tomorrow';
+  }
+  var row=document.querySelector('#hours tr[data-d="'+d+'"]');
+  if(row)row.classList.add('today');
+})();
+(function(){
+  // call in order pad
+  var order=[],list=document.getElementById('list'),hint=document.getElementById('hint'),say=document.getElementById('say'),clear=document.getElementById('clear');
+  function draw(){
+    list.innerHTML='';
+    order.forEach(function(o,i){
+      var li=document.createElement('li'),s=document.createElement('span'),b=document.createElement('button');
+      s.textContent=o.n+' x '+o.name;
+      b.type='button';b.textContent='−';b.setAttribute('aria-label','Remove one '+o.name);
+      b.onclick=function(){o.n--;if(o.n<1)order.splice(i,1);draw()};
+      li.appendChild(s);li.appendChild(b);list.appendChild(li);
+    });
+    var has=order.length>0;
+    hint.hidden=has;say.hidden=!has;clear.hidden=!has;
+    if(has){
+      var bits=order.map(function(o){var side=/^(Fries|Tater tots|Onion rings)$/.test(o.name);return side?o.n+(o.n>1?' orders of ':' order of ')+o.name.toLowerCase():o.n+' '+o.name+(o.n>1?'s':'')});
+      var line=bits.length>1?bits.slice(0,-1).join(', ')+' and '+bits[bits.length-1]:bits[0];
+      say.textContent='Say this when we pick up: "Hi, I\'d like to call in '+line+'."';
+    }
+  }
+  document.querySelectorAll('.add').forEach(function(b){
+    b.addEventListener('click',function(){
+      var name=b.getAttribute('data-item'),f=order.filter(function(o){return o.name===name})[0];
+      if(f)f.n++;else order.push({name:name,n:1});
+      draw();
+    });
+  });
+  clear.addEventListener('click',function(){order=[];draw()});
+})();
+(function(){
+  var els=document.querySelectorAll('.rise');
+  if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return}
+  var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{rootMargin:'0px 0px -8% 0px'});
+  els.forEach(function(e){io.observe(e)});
+  setTimeout(function(){els.forEach(function(e){e.classList.add('in')})},4000);
+})();
+</script>
+</body>
+</html>
